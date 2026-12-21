@@ -7,7 +7,7 @@ description = "Emacs 3D demographics learning simulation theme directory — Sig
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-3d-demographics-learning-simulation-theme-directory"]
 depends_on = []
 
 [maturity]
